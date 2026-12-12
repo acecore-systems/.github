@@ -13,6 +13,7 @@
 - `SUPPORT.md`: 共通のサポート案内
 - [PUBLIC_REPOSITORIES.md](PUBLIC_REPOSITORIES.md): 公開中のリポジトリ一覧と利用先
 - [REPOSITORY_POLICY.md](REPOSITORY_POLICY.md): レビュー・CMS更新・リポジトリ公開の共通運用方針
+- [COST_CHECK.md](COST_CHECK.md): 定期処理・DB・外部APIの費用検証と共有CIの導入手順
 - [REPOSITORY_STRUCTURE.md](REPOSITORY_STRUCTURE.md): READMEの共通項目、構成・ブランチ・worktreeの整理基準
 - `.github/ISSUE_TEMPLATE/`: 共通の Issue フォーム
 - `.github/PULL_REQUEST_TEMPLATE.md`: 共通の Pull Request テンプレート
@@ -33,6 +34,7 @@
 GitHub Actions、`AGENTS.md`、`.github/copilot-instructions.md` は、ここに置くだけでは
 他のリポジトリへ自動適用されません。Actionsは各repoにworkflowを配置するか、
 呼び出し側を用意して再利用します。エージェント向け指示も必要な各repoで管理してください。
+費用回帰の共有アクションは [導入手順](COST_CHECK.md#github-actionsで実行) に従って各repoから呼び出します。
 
 共通設定を使う場合は、個別設定の必要性と差分を確認したうえで、その種類の個別設定を取り除きます。
 独自設定が必要な場合は、そのrepoで管理します。特に独自Issue設定では、必要な非公開連絡先も
