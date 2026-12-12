@@ -34,6 +34,7 @@ Acecore プロジェクトへの改善提案ありがとうございます。
 - 実行した確認内容を書いてください。確認できなかった場合は理由を書いてください。
 - UI や表示内容が変わる場合は、スクリーンショットや変更前後の説明を添えてください。
 - リポジトリで求められていない生成物は差分に含めないでください。
+- 定期処理、DB・ストレージ、外部APIの利用量が変わる場合は、[利用量と費用の検証手順](COST_CHECK.md)に沿って実測値と費用見積を添えてください。
 
 ## レビュー
 
@@ -71,6 +72,7 @@ If unsure, use **Task** and add missing details in comments. Blank Issues are al
 - State what you checked and explain anything you could not verify.
 - For UI or content changes, include screenshots or a before-and-after description.
 - Do not include generated files unless the repository requires them.
+- For changes to scheduled jobs, database or storage operations, or external API usage, include measured usage and a cost estimate using the [cost check guide](COST_CHECK.md).
 
 ### Review
 
