@@ -29,4 +29,6 @@
 - [Aceguessr](https://github.com/acecore-systems/Aceguessr) · [CommonModal](https://github.com/acecore-systems/CommonModal)
 - [aceserver-minecraft-assets](https://github.com/acecore-systems/aceserver-minecraft-assets) · [dynmap](https://github.com/acecore-systems/dynmap)
 
+**0120-987-370**（株式会社Acecore 代表電話・日本国内）でも事業や連携のご相談を受け付けています。
+
 [Official website / 公式サイト](https://acecore.net/) · [Contact / お問い合わせ](https://acecore.net/contact/) · [Security policy / セキュリティポリシー](https://github.com/acecore-systems/.github/blob/main/SECURITY.md)
