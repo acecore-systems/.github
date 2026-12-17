@@ -48,5 +48,5 @@
 
 - **不具合や改善の提案**: 対象リポジトリのREADMEを確認し、Issueからお知らせください。共通フォームでは「不具合」または「タスク」を使います。
 - **コードや文書への参加**: 対象リポジトリの手順と[コントリビューションガイド](https://github.com/acecore-systems/.github/blob/main/CONTRIBUTING.md)を確認し、IssueやPull Requestで提案してください。
-- **事業や連携の相談**: [お問い合わせフォーム](https://acecore.net/contact/)をご利用ください。
+- **事業や連携の相談**は、[お問い合わせフォーム](https://acecore.net/contact/)またはお電話でどうぞ。<br>**0120-987-370**（株式会社Acecore 代表電話・日本国内）
 - **脆弱性の報告**: 公開Issueには投稿せず、対象リポジトリの手順または[共通セキュリティポリシー](https://github.com/acecore-systems/.github/blob/main/SECURITY.md)をご確認ください。
