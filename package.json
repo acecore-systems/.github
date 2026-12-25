@@ -6,7 +6,8 @@
     "node": "24.x"
   },
   "scripts": {
-    "check": "npm run format:check && npm run check:community && npm test",
+    "check": "npm run format:check && npm run check:community && npm run check:ci && npm test",
+    "check:ci": "node scripts/ci-policy.mjs",
     "format:check": "prettier --check .",
     "format": "prettier --write .",
     "check:community": "node scripts/check-community.mjs",

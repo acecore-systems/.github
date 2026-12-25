@@ -1,0 +1,6 @@
+{
+  "name": "Acecore Node.js PR checks",
+  "description": "npm ci and npm run check for PRs. Requires separate coverage for direct pushes. PR単位で古い検証を中止。直接pushの検証は別途必要です。",
+  "categories": ["JavaScript", "TypeScript"],
+  "filePatterns": ["^package-lock.json$"]
+}
