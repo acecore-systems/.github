@@ -29,6 +29,7 @@ Acecore プロジェクトへの改善提案ありがとうございます。
 
 ## Pull Request
 
+- [CI 運用基準](https://github.com/acecore-systems/.github/blob/main/CI_POLICY.md)に従い、関連修正をまとめ、ローカルで検証してから push してください。
 - 変更結果が分かる明確なタイトルにしてください。
 - 関連する Issue がある場合はリンクしてください。
 - 実行した確認内容を書いてください。確認できなかった場合は理由を書いてください。
@@ -67,6 +68,7 @@ If unsure, use **Task** and add missing details in comments. Blank Issues are al
 
 ### Pull requests
 
+- Follow the [CI policy](https://github.com/acecore-systems/.github/blob/main/CI_POLICY.md), group related changes and verify locally before pushing.
 - Use a title that clearly describes the result.
 - Link a related Issue when one exists.
 - State what you checked and explain anything you could not verify.

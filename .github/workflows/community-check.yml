@@ -1,16 +1,21 @@
 name: Community settings
+run-name: >-
+  ${{ github.event_name == 'pull_request' && format('PR #{0} base {1}', github.event.pull_request.number, github.event.pull_request.base.sha) || github.sha }}
 
 on:
   pull_request:
   push:
     branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: read
+  actions: read
+  pull-requests: read
 
 concurrency:
-  group: community-check-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
-  cancel-in-progress: true
+  group: community-check-${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   community-check:
@@ -22,12 +27,22 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+      - id: merged
+        if: github.event_name == 'push'
+        uses: ./actions/verified-merge
+        with:
+          job: community-check
+          step: Community checks
+      - if: steps.merged.outputs.reuse != 'true'
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "24.22.1"
           cache: npm
-      - run: npm ci
-      - run: npm run check
+      - if: steps.merged.outputs.reuse != 'true'
+        run: npm ci
+      - name: Community checks
+        if: steps.merged.outputs.reuse != 'true'
+        run: npm run check
       - if: github.event_name == 'pull_request'
         uses: ./actions/cost-check
         with:

@@ -1,0 +1,1 @@
+Follow [CI_POLICY.md](../CI_POLICY.md) before editing workflows. Inspect triggers and required checks together. Group related changes, run local tests and review the diff before a single push. Preserve audit, release and fallback coverage. Do not trigger CI to experiment or include private inventory data in a PR.

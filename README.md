@@ -5,6 +5,8 @@
 
 ## 管理ファイル
 
+- [CI の共通運用基準と組織点検](CI_POLICY.md)
+
 - `profile/README.md`: GitHub に表示される多言語の Organization プロフィールと公開リポジトリへの導線
 - `profile/README.<言語>.md`: 各言語の事業・公開プロジェクト・参加方法の詳細案内
 - `CODE_OF_CONDUCT.md`: 共通の行動規範
